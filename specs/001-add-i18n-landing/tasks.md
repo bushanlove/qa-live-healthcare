@@ -114,8 +114,8 @@
 
 - [X] T024 [P] Verify WCAG 2.1 AA accessibility for language selector in `src/components/AppHeader.vue` — ensure keyboard navigation (Tab, Enter, Arrow keys), add aria-label to a-select, verify screen reader announces current language
 - [X] T025 [P] Audit zero hard-coded strings — grep Home.vue, AppHeader.vue, AppFooter.vue for any remaining Chinese characters in template/script that should be i18n keys; fix any found
-- [ ] T026 [P] Verify responsive layout at breakpoints (375px, 768px, 1024px, 1440px) after i18n text replacement — check that Russian/Korean text lengths do not cause overflow or layout breakage per Constitution Principle III
-- [ ] T027 Run quickstart.md validation — start dev server, test all 4 language switches, verify persistence across reload, verify number formatting per locale, verify fallback behavior, verify language switch completes within 500ms (SC-001), verify no layout shift beyond natural text length differences (SC-005)
+- [X] T026 [P] Verify responsive layout at breakpoints (375px, 768px, 1024px, 1440px) after i18n text replacement — check that Russian/Korean text lengths do not cause overflow or layout breakage per Constitution Principle III
+- [X] T027 Run quickstart.md validation — start dev server, test all 4 language switches, verify persistence across reload, verify number formatting per locale, verify fallback behavior, verify language switch completes within 500ms (SC-001), verify no layout shift beyond natural text length differences (SC-005)
 
 ---
 
