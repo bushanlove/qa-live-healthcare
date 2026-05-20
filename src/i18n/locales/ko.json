@@ -1,0 +1,65 @@
+{
+  "header": {
+    "brandName": "QA Live Healthcare",
+    "nav": {
+      "home": "홈",
+      "consultation": "상담",
+      "doctors": "의사",
+      "about": "소개"
+    },
+    "login": "의사 로그인",
+    "langSelector": "언어"
+  },
+  "home": {
+    "hero": {
+      "title": "전문 온라인 의료 상담 플랫폼",
+      "subtitle": "전문 의사와 환자를 연결하여 편리하고 효율적인 의료 상담 서비스를 제공합니다",
+      "feature1": "전문 의사 팀",
+      "feature2": "실시간 온라인 상담",
+      "feature3": "개인정보 보호"
+    },
+    "cta": {
+      "consultNow": "지금 상담",
+      "viewDoctors": "의사 보기"
+    },
+    "stats": {
+      "doctors": "전문 의사",
+      "questions": "총 질문",
+      "active": "대기 질문",
+      "sessions": "온라인 진료실"
+    },
+    "rooms": {
+      "title": "개방 진료실",
+      "subtitle": "다음 의사 진료실이 개방되어 있습니다. 상담을 환영합니다",
+      "enterRoom": "진료실 입장",
+      "online": "온라인"
+    }
+  },
+  "footer": {
+    "brand": {
+      "title": "QA Live Healthcare",
+      "desc1": "전문 온라인 의료 상담 플랫폼",
+      "desc2": "편리하고 전문적인 의료 상담 서비스를 제공합니다"
+    },
+    "quickLinks": {
+      "title": "빠른 링크",
+      "home": "홈",
+      "consultation": "상담",
+      "doctors": "의사 팀",
+      "about": "회사 소개"
+    },
+    "contact": {
+      "title": "연락처",
+      "hotline": "상담 전화: 400-123-4567",
+      "hours": "운영 시간: 월-일 8:00-22:00",
+      "email": "이메일: service@qalive.com"
+    },
+    "legal": {
+      "title": "법적 고지",
+      "privacy": "개인정보 처리방침",
+      "terms": "서비스 약관",
+      "disclaimer": "의료 면책 조항"
+    },
+    "copyright": "© 2025 QA Live Healthcare. All rights reserved."
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "header": {
+    "brandName": "QA Live Healthcare",
+    "nav": {
+      "home": "Home",
+      "consultation": "Consultation",
+      "doctors": "Doctors",
+      "about": "About"
+    },
+    "login": "Doctor Login",
+    "langSelector": "Language"
+  },
+  "home": {
+    "hero": {
+      "title": "Professional Online Medical Consultation",
+      "subtitle": "Connecting professional doctors and patients, providing convenient and efficient medical consultation services",
+      "feature1": "Professional Doctor Team",
+      "feature2": "Real-time Online Consultation",
+      "feature3": "Privacy & Security Protection"
+    },
+    "cta": {
+      "consultNow": "Consult Now",
+      "viewDoctors": "View Doctors"
+    },
+    "stats": {
+      "doctors": "Professional Doctors",
+      "questions": "Total Questions",
+      "active": "Pending Questions",
+      "sessions": "Online Clinics"
+    },
+    "rooms": {
+      "title": "Open Clinics",
+      "subtitle": "The following doctor clinics are open, welcome to consult",
+      "enterRoom": "Enter Clinic",
+      "online": "Online"
+    }
+  },
+  "footer": {
+    "brand": {
+      "title": "QA Live Healthcare",
+      "desc1": "Professional online medical consultation platform",
+      "desc2": "Providing convenient and professional medical consultation services"
+    },
+    "quickLinks": {
+      "title": "Quick Links",
+      "home": "Home",
+      "consultation": "Consultation",
+      "doctors": "Doctor Team",
+      "about": "About Us"
+    },
+    "contact": {
+      "title": "Contact Us",
+      "hotline": "Hotline: 400-123-4567",
+      "hours": "Hours: Mon-Sun 8:00-22:00",
+      "email": "Email: service@qalive.com"
+    },
+    "legal": {
+      "title": "Legal",
+      "privacy": "Privacy Policy",
+      "terms": "Terms of Service",
+      "disclaimer": "Medical Disclaimer"
+    },
+    "copyright": "© 2025 QA Live Healthcare. All rights reserved."
+  }
+}
