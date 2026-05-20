@@ -58,7 +58,7 @@
 
 > **NOTE: Write these tests FIRST, ensure they FAIL before implementation**
 
-- [ ] T011 [P] [US1] Unit test for i18n composable in `src/i18n/index.spec.ts` — test locale detection fallback chain (stored → browser → default 'zh'), test localStorage read/write with TTL, test corrupted localStorage fallback, test unsupported browser language fallback
+- [ ] T011 [P] [US1] Unit test for i18n composable in `src/i18n/index.test.ts` — test locale detection fallback chain (stored → browser → default 'zh'), test localStorage read/write with TTL, test corrupted localStorage fallback, test unsupported browser language fallback
 - [ ] T012 [P] [US1] Component test for language selector in `src/components/AppHeader.spec.ts` — test that selecting a language updates i18n locale, test active language is visually indicated, test keyboard navigation (Tab/Enter/Arrow), test 4 options rendered
 
 ### Implementation for User Story 1
